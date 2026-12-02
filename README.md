@@ -6,7 +6,7 @@ A static English-language practice app for the DA test. The official test format
 
 - Mock Exam: 26 randomized rules questions and three randomized diagram questions (29 written questions).
 - The question bank contains 87 rules questions, six apron-marking diagram questions, and four right-of-way diagram questions. Questions from the previous attempt on that device are skipped when enough fresh questions remain.
-- Questions 27–29 are always three different diagram questions: at least one right-of-way question using `Right of way.jpeg` and two apron-marking questions using `Diagram_01.jpeg`. Their order is randomized within the final three positions.
+- Questions 27–29 are always three different diagram questions: at least one right-of-way question using `Right of Way_03.jpeg` and two apron-marking questions using `Diagram_03.jpeg`. Their order is randomized within the final three positions.
 - Every question displays five answer choices. The first four are randomized; “All of the above” and “None of the above” always appear last when present.
 - Rule question order and answer choices are randomized each session.
 - The overall exam format allows up to three errors across 30 questions, and all map items must be correct. The map question is not scored by this app.
